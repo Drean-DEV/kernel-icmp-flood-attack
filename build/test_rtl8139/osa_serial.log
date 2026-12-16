@@ -1,0 +1,19 @@
+[OSA] Booting Monolithic Kernel...
+[OSA] NIC=Realtek RTL8139 vid=10ec did=8139 ready=1 mac=52:54:00:11:11:01
+[OSA] up_ms=507 since_reply_ms=507 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=1007 since_reply_ms=1007 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=1507 since_reply_ms=0 rx=22784 handled=174 q=22610 rx_pps=0 tx_pps=0 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=2007 since_reply_ms=0 rx=31659 handled=424 q=31235 rx_pps=31659 tx_pps=424 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=2507 since_reply_ms=28 rx=52896 handled=660 q=52222 rx_pps=31659 tx_pps=424 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=3007 since_reply_ms=64 rx=75486 handled=892 q=74562 rx_pps=43827 tx_pps=468 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=3507 since_reply_ms=0 rx=95744 handled=1174 q=94570 rx_pps=43827 tx_pps=468 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=4007 since_reply_ms=0 rx=97408 handled=1424 q=95984 rx_pps=21922 tx_pps=532 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=4507 since_reply_ms=0 rx=123679 handled=1674 q=122005 rx_pps=21922 tx_pps=532 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=5007 since_reply_ms=0 rx=146892 handled=1924 q=144968 rx_pps=49484 tx_pps=500 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=5507 since_reply_ms=12 rx=167359 handled=2168 q=165185 rx_pps=49484 tx_pps=500 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=6007 since_reply_ms=48 rx=185905 handled=2400 q=183481 rx_pps=39013 tx_pps=476 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=6507 since_reply_ms=0 rx=206720 handled=2674 q=204046 rx_pps=39013 tx_pps=476 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=7007 since_reply_ms=0 rx=223808 handled=2924 q=220884 rx_pps=37903 tx_pps=524 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=7507 since_reply_ms=0 rx=243520 handled=3174 q=240346 rx_pps=37903 tx_pps=524 link=1(100M) t=0/0 r=0/0
+[OSA] up_ms=8008 since_reply_ms=0 rx=249216 handled=3424 q=245792 rx_pps=25382 tx_pps=499 link=1(100M) t=0/0 r=0/0
+[OSA] KERNEL PANIC vec=14 (#PF Page Fault) eip=0x001059c5 cr2=0x03000000 err=0x2 uptime_ms=8450 since_reply_ms=1 handled=3645 rx=265789 queued=262144

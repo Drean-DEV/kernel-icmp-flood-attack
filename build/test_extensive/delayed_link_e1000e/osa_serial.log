@@ -1,0 +1,21 @@
+[OSA] Booting Monolithic Kernel...
+[OSA] NIC=Intel e1000/e1000e vid=8086 did=10d3 ready=1 mac=52:54:00:11:11:01
+[OSA] up_ms=541 since_reply_ms=541 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=1041 since_reply_ms=1041 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=1541 since_reply_ms=1541 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=2041 since_reply_ms=2041 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=2541 since_reply_ms=2541 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=3041 since_reply_ms=3041 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=3541 since_reply_ms=3541 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=4041 since_reply_ms=4041 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=4541 since_reply_ms=4541 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=5041 since_reply_ms=0 rx=3392 handled=14 q=3378 rx_pps=3392 tx_pps=14 link=1(1000M) t=15/15 r=64/64
+[OSA] up_ms=5541 since_reply_ms=0 rx=45513 handled=264 q=45249 rx_pps=3392 tx_pps=14 link=1(1000M) t=9/9 r=74/73
+[OSA] up_ms=6041 since_reply_ms=0 rx=74961 handled=514 q=74447 rx_pps=71569 tx_pps=500 link=1(1000M) t=5/5 r=83/83
+[OSA] up_ms=6541 since_reply_ms=0 rx=111369 handled=764 q=110605 rx_pps=71569 tx_pps=500 link=1(1000M) t=0/0 r=12/12
+[OSA] up_ms=7041 since_reply_ms=12 rx=144230 handled=1008 q=143216 rx_pps=69269 tx_pps=494 link=1(1000M) t=53/53 r=106/106
+[OSA] up_ms=7541 since_reply_ms=48 rx=179001 handled=1240 q=177737 rx_pps=69269 tx_pps=494 link=1(1000M) t=30/30 r=62/62
+[OSA] up_ms=8041 since_reply_ms=0 rx=207177 handled=1514 q=205663 rx_pps=62947 tx_pps=506 link=1(1000M) t=49/49 r=80/79
+[OSA] up_ms=8541 since_reply_ms=0 rx=235593 handled=1764 q=233829 rx_pps=62947 tx_pps=506 link=1(1000M) t=44/44 r=81/80
+[OSA] up_ms=9041 since_reply_ms=0 rx=261897 handled=2014 q=259883 rx_pps=54720 tx_pps=500 link=1(1000M) t=39/39 r=18/17
+[OSA] KERNEL PANIC vec=14 (#PF Page Fault) eip=0x001059c5 cr2=0x03000000 err=0x2 uptime_ms=9267 since_reply_ms=0 handled=2127 rx=264271 queued=262144

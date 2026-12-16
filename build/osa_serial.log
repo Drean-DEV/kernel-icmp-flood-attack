@@ -1,0 +1,11 @@
+[OSA] Booting Monolithic Kernel...
+[OSA] NIC=Intel e1000/e1000e vid=8086 did=10d3 ready=1 mac=52:54:00:11:11:01
+[OSA] up_ms=541 since_reply_ms=0 rx=30976 handled=243 q=30733 rx_pps=0 tx_pps=0 link=1(1000M) t=52/52 r=1/0
+[OSA] up_ms=1041 since_reply_ms=0 rx=62144 handled=493 q=61651 rx_pps=62144 tx_pps=493 link=1(1000M) t=48/48 r=67/66
+[OSA] up_ms=1541 since_reply_ms=0 rx=94865 handled=743 q=94122 rx_pps=62144 tx_pps=493 link=1(1000M) t=43/43 r=20/20
+[OSA] up_ms=2041 since_reply_ms=0 rx=128462 handled=993 q=127469 rx_pps=66318 tx_pps=500 link=1(1000M) t=38/38 r=82/82
+[OSA] up_ms=2541 since_reply_ms=6 rx=159040 handled=1240 q=157797 rx_pps=66318 tx_pps=500 link=1(1000M) t=30/30 r=69/69
+[OSA] up_ms=3041 since_reply_ms=42 rx=190220 handled=1472 q=188727 rx_pps=61758 tx_pps=479 link=1(1000M) t=7/7 r=18/18
+[OSA] up_ms=3541 since_reply_ms=0 rx=221740 handled=1743 q=219997 rx_pps=61758 tx_pps=479 link=1(1000M) t=23/23 r=51/51
+[OSA] up_ms=4041 since_reply_ms=0 rx=247168 handled=1993 q=245175 rx_pps=56948 tx_pps=521 link=1(1000M) t=18/18 r=9/8
+[OSA] KERNEL PANIC vec=14 (#PF Page Fault) eip=0x001059c5 cr2=0x03000000 err=0x2 uptime_ms=4423 since_reply_ms=32 handled=2168 rx=264328 queued=262144

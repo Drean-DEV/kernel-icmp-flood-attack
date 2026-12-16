@@ -1,0 +1,9 @@
+[OSA] Booting Monolithic Kernel...
+[OSA] NIC=Intel e1000/e1000e vid=8086 did=10d3 ready=1 mac=52:54:00:11:11:01
+[OSA] up_ms=542 since_reply_ms=0 rx=36992 handled=240 q=36752 rx_pps=0 tx_pps=0 link=1(1000M) t=49/49 r=1/0
+[OSA] up_ms=1042 since_reply_ms=0 rx=63296 handled=490 q=62806 rx_pps=63296 tx_pps=490 link=1(1000M) t=45/45 r=67/66
+[OSA] up_ms=1542 since_reply_ms=0 rx=102272 handled=740 q=101532 rx_pps=63296 tx_pps=490 link=1(1000M) t=40/40 r=3/3
+[OSA] up_ms=2042 since_reply_ms=0 rx=147267 handled=990 q=146277 rx_pps=83971 tx_pps=500 link=1(1000M) t=35/35 r=71/71
+[OSA] up_ms=2542 since_reply_ms=0 rx=193792 handled=1240 q=192552 rx_pps=83971 tx_pps=500 link=1(1000M) t=30/30 r=5/5
+[OSA] up_ms=3042 since_reply_ms=36 rx=234243 handled=1472 q=232753 rx_pps=86976 tx_pps=482 link=1(1000M) t=7/7 r=9/9
+[OSA] KERNEL PANIC vec=14 (#PF Page Fault) eip=0x001059c5 cr2=0x03000000 err=0x2 uptime_ms=3498 since_reply_ms=28 handled=1704 rx=263861 queued=262144

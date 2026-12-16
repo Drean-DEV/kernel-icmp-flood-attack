@@ -1,0 +1,64 @@
+[OSB] Booting Microkernel...
+[OSB] NIC=Intel e1000/e1000e vid=8086 did=10d3 io=0xc040
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB] up_ms=500 since_reply_ms=500 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=1000 since_reply_ms=1000 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=1500 since_reply_ms=1500 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=2000 since_reply_ms=2000 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=2500 since_reply_ms=2500 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=3000 since_reply_ms=3000 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB] up_ms=3500 since_reply_ms=3500 tx=0 rx=0 tx_pps=0 rx_pps=0 restarts=0 gen=1 link=0(1000M) t=0/0 r=0/127
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #1 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=4000 since_reply_ms=106 tx=47232 rx=80 tx_pps=47232 rx_pps=80 restarts=1 gen=1 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #2 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=4500 since_reply_ms=179 tx=74944 rx=160 tx_pps=47232 rx_pps=80 restarts=2 gen=2 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #3 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=5000 since_reply_ms=253 tx=105280 rx=240 tx_pps=58048 rx_pps=160 restarts=3 gen=3 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #4 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=5500 since_reply_ms=2 tx=136448 rx=345 tx_pps=58048 rx_pps=160 restarts=4 gen=5 link=1(1000M) t=1/1 r=26/25
+[OSB] USER DRIVER FAULT #5 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=6000 since_reply_ms=1 tx=174464 rx=468 tx_pps=69184 rx_pps=228 restarts=5 gen=6 link=1(1000M) t=1/1 r=69/68
+[OSB] USER DRIVER FAULT #6 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=6500 since_reply_ms=48 tx=205824 rx=560 tx_pps=69184 rx_pps=228 restarts=6 gen=7 link=1(1000M) t=1/1 r=81/80
+[OSB] USER DRIVER FAULT #7 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #8 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=7000 since_reply_ms=123 tx=233920 rx=653 tx_pps=59456 rx_pps=185 restarts=8 gen=8 link=0(1000M) t=1/1 r=94/93
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #9 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=7500 since_reply_ms=198 tx=259904 rx=733 tx_pps=59456 rx_pps=185 restarts=9 gen=9 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=8000 since_reply_ms=354 tx=520384 rx=772 tx_pps=286464 rx_pps=119 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=8500 since_reply_ms=854 tx=940800 rx=772 tx_pps=286464 rx_pps=119 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=9000 since_reply_ms=1354 tx=1369024 rx=772 tx_pps=848640 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=9500 since_reply_ms=1854 tx=1788800 rx=772 tx_pps=848640 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=10000 since_reply_ms=2354 tx=2216896 rx=772 tx_pps=847872 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=10500 since_reply_ms=2854 tx=2643968 rx=772 tx_pps=847872 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=11000 since_reply_ms=3354 tx=3048192 rx=772 tx_pps=831296 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39
+[OSB] up_ms=11500 since_reply_ms=3854 tx=3498944 rx=772 tx_pps=831296 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=40/39

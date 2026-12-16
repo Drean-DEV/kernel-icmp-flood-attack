@@ -1,0 +1,123 @@
+[OSB] Booting Microkernel...
+[OSB] NIC=Intel e1000/e1000e vid=8086 did=10d3 io=0xc040
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #1 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB] up_ms=500 since_reply_ms=292 tx=30464 rx=80 tx_pps=0 rx_pps=0 restarts=1 gen=2 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #2 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1000 since_reply_ms=2 tx=69312 rx=202 tx_pps=69312 rx_pps=202 restarts=2 gen=3 link=1(1000M) t=1/1 r=43/42
+[OSB] USER DRIVER FAULT #3 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1500 since_reply_ms=7 tx=112576 rx=320 tx_pps=69312 rx_pps=202 restarts=3 gen=4 link=1(1000M) t=1/1 r=81/80
+[OSB] USER DRIVER FAULT #4 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #5 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2000 since_reply_ms=87 tx=147904 rx=400 tx_pps=78592 rx_pps=198 restarts=5 gen=5 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #6 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2500 since_reply_ms=192 tx=175936 rx=480 tx_pps=78592 rx_pps=198 restarts=6 gen=6 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #7 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=3000 since_reply_ms=270 tx=199744 rx=560 tx_pps=51840 rx_pps=160 restarts=7 gen=7 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #8 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=3500 since_reply_ms=2 tx=220416 rx=688 tx_pps=51840 rx_pps=160 restarts=8 gen=9 link=1(1000M) t=1/1 r=49/48
+[OSB] USER DRIVER FAULT #9 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=4000 since_reply_ms=1 tx=257728 rx=844 tx_pps=57984 rx_pps=284 restarts=9 gen=10 link=1(1000M) t=1/1 r=112/111
+[OSB] up_ms=4500 since_reply_ms=498 tx=549120 rx=848 tx_pps=57984 rx_pps=284 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=5000 since_reply_ms=998 tx=877376 rx=848 tx_pps=619648 rx_pps=4 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=5500 since_reply_ms=1498 tx=1215680 rx=848 tx_pps=619648 rx_pps=4 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=6000 since_reply_ms=1998 tx=1556800 rx=848 tx_pps=679424 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=6500 since_reply_ms=2498 tx=1907968 rx=848 tx_pps=679424 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=7000 since_reply_ms=2998 tx=2250624 rx=848 tx_pps=693824 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=7500 since_reply_ms=3498 tx=2577408 rx=848 tx_pps=693824 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=8000 since_reply_ms=3998 tx=2920000 rx=848 tx_pps=669376 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=8500 since_reply_ms=4498 tx=3265408 rx=848 tx_pps=669376 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=9000 since_reply_ms=4998 tx=3607296 rx=848 tx_pps=687296 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=9500 since_reply_ms=5498 tx=3937984 rx=848 tx_pps=687296 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=10000 since_reply_ms=5998 tx=4278336 rx=848 tx_pps=671040 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=10500 since_reply_ms=6498 tx=4620096 rx=848 tx_pps=671040 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=11000 since_reply_ms=6998 tx=4946560 rx=848 tx_pps=668224 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=11500 since_reply_ms=7498 tx=5238336 rx=848 tx_pps=668224 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=12000 since_reply_ms=7998 tx=5533056 rx=848 tx_pps=586496 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=12500 since_reply_ms=8498 tx=5868800 rx=848 tx_pps=586496 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=13000 since_reply_ms=8998 tx=6201728 rx=848 tx_pps=668672 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=13500 since_reply_ms=9498 tx=6528384 rx=848 tx_pps=668672 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=14000 since_reply_ms=9998 tx=6805120 rx=848 tx_pps=603392 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=14500 since_reply_ms=10498 tx=7116288 rx=848 tx_pps=603392 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=15000 since_reply_ms=10998 tx=7424896 rx=848 tx_pps=619776 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=15500 since_reply_ms=11498 tx=7742144 rx=848 tx_pps=619776 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=16000 since_reply_ms=11998 tx=8045120 rx=848 tx_pps=620224 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=16500 since_reply_ms=12498 tx=8367552 rx=848 tx_pps=620224 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=17000 since_reply_ms=12998 tx=8692288 rx=848 tx_pps=647168 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=17500 since_reply_ms=13498 tx=9019136 rx=848 tx_pps=647168 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=18000 since_reply_ms=13998 tx=9346368 rx=848 tx_pps=654080 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=18500 since_reply_ms=14498 tx=9677184 rx=848 tx_pps=654080 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=19000 since_reply_ms=14998 tx=10008448 rx=848 tx_pps=662080 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=19500 since_reply_ms=15498 tx=10331840 rx=848 tx_pps=662080 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=20000 since_reply_ms=15998 tx=10658944 rx=848 tx_pps=650496 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=20500 since_reply_ms=16498 tx=10985408 rx=848 tx_pps=650496 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=21000 since_reply_ms=16998 tx=11310272 rx=848 tx_pps=651328 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=21500 since_reply_ms=17498 tx=11630144 rx=848 tx_pps=651328 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=22000 since_reply_ms=17998 tx=11953088 rx=848 tx_pps=642816 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=22500 since_reply_ms=18498 tx=12271680 rx=848 tx_pps=642816 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=23000 since_reply_ms=18998 tx=12586176 rx=848 tx_pps=633088 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=23500 since_reply_ms=19498 tx=12910976 rx=848 tx_pps=633088 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=24000 since_reply_ms=19998 tx=13237760 rx=848 tx_pps=651584 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=24500 since_reply_ms=20498 tx=13557056 rx=848 tx_pps=651584 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=25000 since_reply_ms=20998 tx=13879872 rx=848 tx_pps=642112 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=25500 since_reply_ms=21498 tx=14206656 rx=848 tx_pps=642112 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=26000 since_reply_ms=21998 tx=14529280 rx=848 tx_pps=649408 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=26500 since_reply_ms=22498 tx=14849088 rx=848 tx_pps=649408 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=27000 since_reply_ms=22998 tx=15181376 rx=848 tx_pps=652096 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=27500 since_reply_ms=23498 tx=15498816 rx=848 tx_pps=652096 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=28000 since_reply_ms=23998 tx=15829120 rx=848 tx_pps=647744 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=28500 since_reply_ms=24498 tx=16170816 rx=848 tx_pps=647744 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=29000 since_reply_ms=24998 tx=16509696 rx=848 tx_pps=680576 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=29500 since_reply_ms=25498 tx=16841024 rx=848 tx_pps=680576 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=30000 since_reply_ms=25998 tx=17184896 rx=848 tx_pps=675200 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=30500 since_reply_ms=26498 tx=17527360 rx=848 tx_pps=675200 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=31000 since_reply_ms=26998 tx=17867648 rx=848 tx_pps=682752 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=31500 since_reply_ms=27498 tx=18213632 rx=848 tx_pps=682752 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=32000 since_reply_ms=27998 tx=18560832 rx=848 tx_pps=693184 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=32500 since_reply_ms=28498 tx=18906112 rx=848 tx_pps=693184 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=33000 since_reply_ms=28998 tx=19247424 rx=848 tx_pps=686592 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=33500 since_reply_ms=29498 tx=19588160 rx=848 tx_pps=686592 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=34000 since_reply_ms=29998 tx=19929216 rx=848 tx_pps=681792 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=34500 since_reply_ms=30498 tx=20270720 rx=848 tx_pps=681792 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=35000 since_reply_ms=30998 tx=20609856 rx=848 tx_pps=680640 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=35500 since_reply_ms=31498 tx=20947136 rx=848 tx_pps=680640 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=36000 since_reply_ms=31998 tx=21273600 rx=848 tx_pps=663744 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=36500 since_reply_ms=32498 tx=21597056 rx=848 tx_pps=663744 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=37000 since_reply_ms=32998 tx=21919360 rx=848 tx_pps=645760 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=37500 since_reply_ms=33498 tx=22242688 rx=848 tx_pps=645760 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=38000 since_reply_ms=33998 tx=22574400 rx=848 tx_pps=655040 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=38500 since_reply_ms=34498 tx=22898304 rx=848 tx_pps=655040 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=39000 since_reply_ms=34998 tx=23224000 rx=848 tx_pps=649600 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=39500 since_reply_ms=35498 tx=23548608 rx=848 tx_pps=649600 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=40000 since_reply_ms=35998 tx=23858816 rx=848 tx_pps=634816 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=40500 since_reply_ms=36498 tx=24182400 rx=848 tx_pps=634816 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115
+[OSB] up_ms=41000 since_reply_ms=36998 tx=24509632 rx=848 tx_pps=650816 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=116/115

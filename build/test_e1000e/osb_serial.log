@@ -1,0 +1,56 @@
+[OSB] Booting Microkernel...
+[OSB] NIC=Intel e1000/e1000e vid=8086 did=10d3 io=0xc040
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #1 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB] up_ms=500 since_reply_ms=292 tx=32064 rx=80 tx_pps=0 rx_pps=0 restarts=1 gen=2 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #2 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1000 since_reply_ms=2 tx=50944 rx=213 tx_pps=50944 rx_pps=213 restarts=2 gen=3 link=1(1000M) t=1/1 r=55/54
+[OSB] USER DRIVER FAULT #3 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1500 since_reply_ms=1 tx=86720 rx=331 tx_pps=50944 rx_pps=213 restarts=3 gen=4 link=1(1000M) t=1/1 r=80/79
+[OSB] USER DRIVER FAULT #4 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #5 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2000 since_reply_ms=76 tx=125696 rx=412 tx_pps=74752 rx_pps=199 restarts=5 gen=5 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #6 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2500 since_reply_ms=163 tx=160064 rx=492 tx_pps=74752 rx_pps=199 restarts=6 gen=6 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #7 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=3000 since_reply_ms=240 tx=192128 rx=572 tx_pps=66432 rx_pps=160 restarts=7 gen=7 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #8 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB] up_ms=3500 since_reply_ms=312 tx=222208 rx=652 tx_pps=66432 rx_pps=160 restarts=8 gen=9 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #9 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=4000 since_reply_ms=45 tx=280832 rx=775 tx_pps=88704 rx_pps=203 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=4500 since_reply_ms=545 tx=706688 rx=775 tx_pps=88704 rx_pps=203 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=5000 since_reply_ms=1045 tx=1135168 rx=775 tx_pps=854336 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=5500 since_reply_ms=1545 tx=1562560 rx=775 tx_pps=854336 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=6000 since_reply_ms=2045 tx=2001344 rx=775 tx_pps=866176 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=6500 since_reply_ms=2545 tx=2432064 rx=775 tx_pps=866176 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=7000 since_reply_ms=3045 tx=2838912 rx=775 tx_pps=837568 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43
+[OSB] up_ms=7500 since_reply_ms=3545 tx=3253632 rx=775 tx_pps=837568 rx_pps=0 restarts=9 gen=10 link=1(1000M) t=1/1 r=44/43

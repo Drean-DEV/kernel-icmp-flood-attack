@@ -1,0 +1,38 @@
+[OSA] Booting Monolithic Kernel...
+[OSA] NIC=Intel e1000/e1000e vid=8086 did=10d3 ready=1 mac=52:54:00:11:11:01
+[OSA] up_ms=542 since_reply_ms=542 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=1042 since_reply_ms=1042 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=0/0 r=0/127
+[OSA] up_ms=1542 since_reply_ms=1542 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=2/2 r=2/1
+[OSA] up_ms=2042 since_reply_ms=2042 rx=0 handled=0 q=0 rx_pps=0 tx_pps=0 link=1(1000M) t=12/12 r=12/11
+[OSA] up_ms=2542 since_reply_ms=0 rx=6208 handled=46 q=6162 rx_pps=0 tx_pps=0 link=1(1000M) t=2/2 r=83/83
+[OSA] up_ms=3042 since_reply_ms=0 rx=51093 handled=296 q=50797 rx_pps=51093 tx_pps=296 link=1(1000M) t=62/62 r=43/42
+[OSA] up_ms=3542 since_reply_ms=4 rx=51093 handled=544 q=50547 rx_pps=51093 tx_pps=296 link=1(1000M) t=0/0 r=53/52
+[OSA] up_ms=4042 since_reply_ms=39 rx=60780 handled=776 q=59984 rx_pps=9687 tx_pps=480 link=1(1000M) t=48/48 r=19/19
+[OSA] up_ms=4542 since_reply_ms=0 rx=79381 handled=1046 q=78335 rx_pps=9687 tx_pps=480 link=1(1000M) t=2/2 r=65/64
+[OSA] up_ms=5042 since_reply_ms=0 rx=79381 handled=1296 q=78085 rx_pps=18601 tx_pps=520 link=1(1000M) t=6/6 r=75/74
+[OSA] up_ms=5542 since_reply_ms=0 rx=106709 handled=1546 q=105163 rx_pps=18601 tx_pps=520 link=1(1000M) t=6/6 r=17/16
+[OSA] up_ms=6042 since_reply_ms=0 rx=106709 handled=1796 q=104913 rx_pps=27328 tx_pps=500 link=1(1000M) t=6/6 r=23/22
+[OSA] up_ms=6542 since_reply_ms=0 rx=106709 handled=2046 q=104663 rx_pps=27328 tx_pps=500 link=1(1000M) t=10/10 r=33/32
+[OSA] up_ms=7042 since_reply_ms=24 rx=132821 handled=2284 q=130525 rx_pps=26112 tx_pps=488 link=1(1000M) t=60/60 r=37/36
+[OSA] up_ms=7542 since_reply_ms=60 rx=132821 handled=2516 q=130275 rx_pps=26112 tx_pps=488 link=1(1000M) t=45/45 r=46/45
+[OSA] up_ms=8042 since_reply_ms=0 rx=132821 handled=2796 q=130025 rx_pps=0 tx_pps=512 link=1(1000M) t=14/14 r=55/54
+[OSA] up_ms=8542 since_reply_ms=0 rx=132885 handled=3046 q=129839 rx_pps=0 tx_pps=512 link=1(1000M) t=13/13 r=124/123
+[OSA] up_ms=9042 since_reply_ms=0 rx=132885 handled=3296 q=129589 rx_pps=64 tx_pps=500 link=1(1000M) t=17/17 r=6/5
+[OSA] up_ms=9542 since_reply_ms=0 rx=141909 handled=3546 q=138363 rx_pps=64 tx_pps=500 link=1(1000M) t=18/18 r=77/76
+[OSA] up_ms=10042 since_reply_ms=8 rx=141909 handled=3792 q=138113 rx_pps=9024 tx_pps=496 link=1(1000M) t=16/16 r=85/84
+[OSA] up_ms=10542 since_reply_ms=44 rx=141909 handled=4024 q=137863 rx_pps=9024 tx_pps=496 link=1(1000M) t=2/2 r=95/94
+[OSA] up_ms=11042 since_reply_ms=0 rx=142037 handled=4296 q=137741 rx_pps=128 tx_pps=504 link=1(1000M) t=22/22 r=99/98
+[OSA] up_ms=11542 since_reply_ms=0 rx=142037 handled=4546 q=137491 rx_pps=128 tx_pps=504 link=1(1000M) t=26/26 r=109/108
+[OSA] up_ms=12042 since_reply_ms=0 rx=149461 handled=4796 q=144665 rx_pps=7424 tx_pps=500 link=1(1000M) t=28/28 r=117/116
+[OSA] up_ms=12542 since_reply_ms=0 rx=149461 handled=5046 q=144415 rx_pps=7424 tx_pps=500 link=1(1000M) t=28/28 r=123/122
+[OSA] up_ms=13042 since_reply_ms=0 rx=149461 handled=5296 q=144165 rx_pps=0 tx_pps=500 link=1(1000M) t=32/32 r=5/4
+[OSA] up_ms=13542 since_reply_ms=28 rx=181781 handled=5532 q=176235 rx_pps=0 tx_pps=500 link=1(1000M) t=16/16 r=73/72
+[OSA] up_ms=14042 since_reply_ms=64 rx=181781 handled=5764 q=175985 rx_pps=32320 tx_pps=468 link=1(1000M) t=1/1 r=82/81
+[OSA] up_ms=14542 since_reply_ms=0 rx=181781 handled=6046 q=175735 rx_pps=32320 tx_pps=468 link=1(1000M) t=37/37 r=92/91
+[OSA] up_ms=15042 since_reply_ms=0 rx=220245 handled=6296 q=213949 rx_pps=38464 tx_pps=532 link=1(1000M) t=32/32 r=29/28
+[OSA] up_ms=15542 since_reply_ms=0 rx=220245 handled=6546 q=213699 rx_pps=38464 tx_pps=532 link=1(1000M) t=36/36 r=39/38
+[OSA] up_ms=16043 since_reply_ms=0 rx=221720 handled=6796 q=214924 rx_pps=1473 tx_pps=499 link=1(1000M) t=40/40 r=115/115
+[OSA] up_ms=16543 since_reply_ms=13 rx=247253 handled=7040 q=240207 rx_pps=1473 tx_pps=499 link=1(1000M) t=31/31 r=52/51
+[OSA] up_ms=17043 since_reply_ms=49 rx=247253 handled=7272 q=239957 rx_pps=25533 tx_pps=476 link=1(1000M) t=17/17 r=62/61
+[OSA] up_ms=17543 since_reply_ms=1 rx=265685 handled=7546 q=258139 rx_pps=25533 tx_pps=476 link=1(1000M) t=42/42 r=68/68
+[OSA] KERNEL PANIC vec=14 (#PF Page Fault) eip=0x001059c5 cr2=0x03000000 err=0x2 uptime_ms=17550 since_reply_ms=0 handled=7550 rx=269694 queued=262144

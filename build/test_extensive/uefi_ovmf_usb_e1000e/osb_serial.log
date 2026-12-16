@@ -1,0 +1,57 @@
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01HBdsDxe: loading Boot0001 "UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:02.0-1" from PciRoot(0x0)/Pci(0x2,0x0)/USB(0x0,0x0)
+BdsDxe: starting Boot0001 "UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:02.0-1" from PciRoot(0x0)/Pci(0x2,0x0)/USB(0x0,0x0)
+[0m[30m[40m[2J[01;01H[0m[37m[40m[02;40HGNU GRUB  version 2.12
+
+[04;02H┌────────────────────────────────────────────────────────────────────────────────────────────────┐[05;02H││[06;02H││[07;02H││[08;02H││[09;02H││[10;02H││[11;02H││[12;02H││[13;02H││[14;02H││[15;02H││[16;02H││[17;02H││[18;02H││[19;02H││[20;02H││[21;02H││[22;02H││[23;02H││[24;02H└────────────────────────────────────────────────────────────────────────────────────────────────┘[25;02H[26;02H     Use the ▲ and ▼ keys to select which entry is highlighted.                              
+      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for 
+      a command-line.                                                                          [0m[30m[47m[05;03H*OSB - Microkernel + Ring-3 Driver (192.168.0.2)                                                [0m[37m[40m[06;03H OSB - VGA 80x25 Text Mode Fallback (192.168.0.2)                                               [07;03H                                                                                                [08;03H                                                                                                [09;03H                                                                                                [10;03H                                                                                                [11;03H                                                                                                [12;03H                                                                                                [13;03H                                                                                                [14;03H                                                                                                [15;03H                                                                                                [16;03H                                                                                                [17;03H                                                                                                [18;03H                                                                                                [19;03H                                                                                                [20;03H                                                                                                [21;03H                                                                                                [22;03H                                                                                                [23;03H                                                                                                 [29;01H   The highlighted entry will be executed automatically in 1s.                                     [29;01H   The highlighted entry will be executed automatically in 0s.                                     [0m[30m[40m[2J[01;01H[0m[37m[40m[0m[30m[40m[2J[01;01H[0m[37m[40m[OSB] Booting Microkernel...
+[OSB] NIC=Intel e1000/e1000e vid=8086 did=10d3 io=0x6060
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #1 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB] up_ms=500 since_reply_ms=294 tx=39616 rx=80 tx_pps=0 rx_pps=0 restarts=1 gen=2 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #2 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1000 since_reply_ms=1 tx=75520 rx=214 tx_pps=75520 rx_pps=214 restarts=2 gen=3 link=1(1000M) t=1/1 r=56/55
+[OSB] USER DRIVER FAULT #3 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=1500 since_reply_ms=2 tx=117888 rx=345 tx_pps=75520 rx_pps=214 restarts=3 gen=4 link=1(1000M) t=1/1 r=93/92
+[OSB] USER DRIVER FAULT #4 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #5 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2000 since_reply_ms=72 tx=161920 rx=439 tx_pps=86400 rx_pps=225 restarts=5 gen=5 link=0(1000M) t=1/1 r=94/93
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #6 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=2500 since_reply_ms=145 tx=191104 rx=519 tx_pps=86400 rx_pps=225 restarts=6 gen=6 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #7 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB] up_ms=3000 since_reply_ms=152 tx=223040 rx=600 tx_pps=61120 rx_pps=161 restarts=7 gen=7 link=0(1000M) t=1/1 r=82/81
+[OSB-DRV] Ring-3 network driver starting
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] USER DRIVER FAULT #8 vec=14 (#PF Page Fault) eip=0x00400330 cr2=0x00581000 -> RESTARTING
+[OSB-DRV] Ring-3 network driver starting
+[OSB] up_ms=3500 since_reply_ms=298 tx=260032 rx=680 tx_pps=61120 rx_pps=161 restarts=8 gen=9 link=0(1000M) t=1/1 r=81/80
+[OSB-DRV] NIC initialized OK
+[OSB-DRV] ARP resolved for 192.168.0.1, starting max-rate ICMP flood
+[OSB] up_ms=4000 since_reply_ms=449 tx=627584 rx=731 tx_pps=404544 rx_pps=131 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=4500 since_reply_ms=949 tx=1050880 rx=731 tx_pps=404544 rx_pps=131 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=5000 since_reply_ms=1449 tx=1513024 rx=731 tx_pps=885440 rx_pps=0 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=5500 since_reply_ms=1949 tx=1994048 rx=731 tx_pps=885440 rx_pps=0 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=6000 since_reply_ms=2449 tx=2455616 rx=731 tx_pps=942592 rx_pps=0 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=6500 since_reply_ms=2949 tx=2880320 rx=731 tx_pps=942592 rx_pps=0 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
+[OSB] up_ms=7000 since_reply_ms=3449 tx=3305344 rx=731 tx_pps=849728 rx_pps=0 restarts=8 gen=9 link=1(1000M) t=1/1 r=52/51
